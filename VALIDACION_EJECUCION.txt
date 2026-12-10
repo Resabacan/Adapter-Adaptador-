@@ -1,0 +1,6 @@
+=== DEMOSTRACIÓN ADAPTER - TENDAK 2WD ===
+[Cliente] Solicitando distancia mediante MedidorDistancia...
+[Proveedor existente] Tiempo de eco entregado: 1160 microsegundos.
+[Adaptador] Conversión: 1160 microsegundos -> 20.0 cm.
+[Cliente] Distancia recibida: 20.0 cm.
+=== FIN DE LA DEMOSTRACIÓN ===
